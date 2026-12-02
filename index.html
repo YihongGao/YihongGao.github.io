@@ -32,8 +32,8 @@
             Team Lead of a 4-person team at Autopass, with final accountability for production operations and incident response.
           </p>
           <ul>
-            <li><strong>Team leadership</strong>: lead a 4-person team across payments, loyalty, subscriptions and AI, owning sprint planning, architecture decisions and code review standards.</li>
-            <li><strong>Systems &amp; architecture</strong>: designed and delivered a microservice payment platform, migrating with zero major incidents and using idempotent transactions to prevent double charges, across architecture, backend, GCP/Kubernetes infrastructure and CI/CD.</li>
+            <li><strong>Team leadership</strong>: own sprint planning, architecture decisions and code review standards across four product lines (payments, loyalty, subscriptions, AI).</li>
+            <li><strong>Systems &amp; architecture</strong>: designed and delivered a microservice payment platform end to end, spanning architecture, backend, GCP/Kubernetes infrastructure and CI/CD; migrated it with zero major incidents, with idempotent transactions preventing double charges.</li>
             <li><strong>AI applications</strong>: brought AI into internal operations (OCR, an operations MCP server) to cut manual work, built an AI voice assistant, and led the team's adoption of agentic coding.</li>
           </ul>
         </div>
@@ -61,12 +61,13 @@
             <h4>Payments &amp; Loyalty Backend</h4>
             <p class="stack">Kotlin · Quarkus · PostgreSQL · Redis · GCP Pub/Sub</p>
             <ul>
-              <li><strong>Payment core migration</strong>: in an organization new to distributed systems, carved the parking transaction core out of a legacy monolith and rebuilt it as a microservice payment platform; shifted traffic gradually using feature flags and canary releases, completing the cutover with zero major incidents.</li>
-              <li><strong>Platform ownership</strong>: designed all 11 microservices and remain their primary owner.</li>
+              <li><strong>Payment core migration</strong>: in an organization new to distributed systems, led the carve-out of the parking transaction core from a legacy monolith and rebuilt it as a microservice payment platform; shifted traffic gradually using feature flags and canary releases, completing the cutover with zero major incidents.</li>
+              <li><strong>Platform ownership</strong>: designed the architecture of all 11 microservices and remain their primary owner.</li>
               <li><strong>Idempotent transactions</strong>: built idempotent order processing that guarantees transaction correctness; since launch, it has caused zero double charges or duplicate e-invoices.</li>
-              <li><strong>E-invoicing &amp; reconciliation</strong>: fully automated e-invoice uploads, parking reconciliation and payouts with monitoring and alerts, cutting manual engineering and finance work; along the way, found and fixed amount discrepancies in legacy reconciliation reports that had been causing under-billing.</li>
+              <li><strong>E-invoicing &amp; reconciliation</strong>: fully automated e-invoice uploads, parking reconciliation and payouts with monitoring and alerts, cutting manual engineering and finance work.</li>
+              <li><strong>Under-billing fix</strong>: found and fixed amount discrepancies in legacy reconciliation reports that had been causing under-billing.</li>
               <li><strong>Loyalty points</strong>: single-handedly built the loyalty platform from scratch, integrating a convenience-store chain and a leading telecom operator from account linking to monthly settlement.</li>
-              <li><strong>Subscription management</strong>: unified in-app (RevenueCat) and web (Recur) subscriptions, supporting upgrades and next-cycle plan changes without overlapping active subscriptions; issue subscribers' monthly point rebates in batches with duplicate protection.</li>
+              <li><strong>Subscription management</strong>: unified in-app (RevenueCat) and web (Recur) subscriptions, supporting upgrades and next-cycle plan changes without overlapping active subscriptions; built batched issuance of subscribers' monthly point rebates with duplicate protection.</li>
             </ul>
 
             <h4>AI Products</h4>
@@ -75,20 +76,20 @@
               <li><strong>AI voice assistant</strong>: primary owner of a voice assistant that lets drivers navigate, check parking-lot and on-street space availability, and get payment links. Zero to launch in under a month; now available to all subscribers.</li>
               <li><strong>Reliability by design</strong>: the AI only interprets speech; system rules gate every trip and destination change, limiting hallucination impact. Designed an eval gate that every change must pass before release.</li>
               <li><strong>OCR</strong>: replaced manual data entry with AI-based OCR, cutting review time per document from ~10 minutes to under 1 minute; PII never reaches logs or storage.</li>
-              <li><strong>Operations MCP server</strong>: built an MCP server that lets marketing and customer-service staff query member and subscription data in natural language without asking engineers, with read and write permissions granted separately, allow-listed tools and audit logs.</li>
+              <li><strong>Operations MCP server</strong>: built an MCP server that lets marketing and customer-service staff query member and subscription data in natural language without asking engineers, with permission controls and audit logs.</li>
             </ul>
 
             <h4>Cloud Platform &amp; DevOps</h4>
             <p class="stack">GCP · GKE · Terraform · Kustomize · Argo CD · GitHub Actions · OpenTelemetry</p>
             <ul>
-              <li><strong>GitOps</strong>: manage 5 GKE clusters running 18 production services (incl. the payment platform's 11) and their GCP resources with Argo CD, Kustomize and Terraform; every change is reviewed in Git, traceable and reversible.</li>
+              <li><strong>GitOps</strong>: manage 5 GKE clusters running 13 production services, plus their GCP resources, with Argo CD, Kustomize and Terraform; every change is reviewed in Git, traceable and reversible.</li>
               <li><strong>CI/CD standard</strong>: built shared workflows (incl. DB schema review) that became the CI/CD standard for all services; replaced service-account keys with Workload Identity Federation.</li>
-              <li><strong>Observability</strong>: tie traces, logs and metrics together with OpenTelemetry, with a single trace ID propagating from the load balancer through the application, cutting initial incident triage from 10–20 minutes on average to under 5 minutes; AI-assisted root-cause analysis correlates logs, traces, metrics and source code.</li>
+              <li><strong>Observability</strong>: tie traces, logs and metrics together with OpenTelemetry, with a single trace ID propagating from the load balancer through the application, cutting initial incident triage from 10–20 minutes on average to under 5 minutes; built an AI root-cause analysis workflow on MCP and Skills that correlates logs, traces, metrics and source code.</li>
             </ul>
 
             <h4>Leadership &amp; Technology Adoption</h4>
             <ul>
-              <li><strong>Team leadership</strong>: lead a 4-person team, running sprint planning and delivery across four product lines (payments, loyalty, subscriptions, AI); own architecture decisions and technology choices (incl. the parking payment platform and AI voice assistant) and set code review standards; assign module ownership across the team, serving as second-line escalation, and write the runbooks.</li>
+              <li><strong>Team leadership</strong>: lead a 4-person team, running sprint planning and delivery across four product lines (payments, loyalty, subscriptions, AI); own architecture decisions and technology choices (incl. the parking payment platform and AI voice assistant) and set code review standards; assign module ownership, with team members on first-line support and myself as second-line escalation; write the runbooks.</li>
               <li><strong>Agentic coding adoption</strong>: introduced Claude Code, MCP and Skills, now the in-house engineering team's primary way of building software, and presented them company-wide to managers, PMs, marketing and engineers.</li>
             </ul>
           </article>
