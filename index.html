@@ -29,10 +29,11 @@
         <div>
           <p>
             Senior software engineer with 11+ years across banking, payments and mobility. Currently
-            Team Lead (4 engineers) at Autopass, with final accountability for production operations and incident response.
+            Team Lead of a 4-person team at Autopass, with final accountability for production operations and incident response.
           </p>
           <ul>
-            <li><strong>Systems &amp; architecture</strong>: design and deliver a microservice payment platform (idempotent transactions, GitOps rollback, multi-service GKE operations) across architecture, backend, GCP/Kubernetes infrastructure and CI/CD.</li>
+            <li><strong>Team leadership</strong>: lead a 4-person team across payments, loyalty, subscriptions and AI, owning sprint planning, architecture decisions and code review standards.</li>
+            <li><strong>Systems &amp; architecture</strong>: designed and delivered a microservice payment platform, migrating with zero major incidents and using idempotent transactions to prevent double charges, across architecture, backend, GCP/Kubernetes infrastructure and CI/CD.</li>
             <li><strong>AI applications</strong>: brought AI into internal operations (OCR, an operations MCP server) to cut manual work, built an AI voice assistant, and led the team's adoption of agentic coding.</li>
           </ul>
         </div>
@@ -58,36 +59,37 @@
             <p class="role">Senior Software Engineer (Team Lead) · Taipei</p>
 
             <h4>Payments &amp; Loyalty Backend</h4>
-            <p class="stack">Kotlin · Quarkus · GraalVM Native Image · PostgreSQL · Redis · GCP Pub/Sub</p>
+            <p class="stack">Kotlin · Quarkus · PostgreSQL · Redis · GCP Pub/Sub</p>
             <ul>
-              <li><strong>Large-scale system migration</strong>: in an organization new to distributed systems, led the carve-out of the parking transaction core from a legacy monolith into a highly available, scalable microservice payment platform, shifting traffic gradually with feature flags and canary releases with zero major incidents; primary owner of all 11 microservices, from architecture and development to on-call.</li>
-              <li><strong>Idempotent transactions</strong>: built idempotent order processing that safeguards transaction correctness, with zero double charges or duplicate e-invoices from order processing since launch.</li>
-              <li><strong>E-invoicing &amp; reconciliation</strong>: fully automated e-invoice uploads, reconciliation and payouts with monitoring and alerts, reducing manual engineering and finance work; along the way, found and fixed amount errors in legacy financial reports, reducing losses.</li>
-              <li><strong>Loyalty points</strong>: single-handedly built the loyalty platform from scratch, integrating a national convenience-store chain and a major telecom operator from account linking to monthly settlement.</li>
-              <li><strong>Subscription management</strong>: unified in-app (RevenueCat) and web (Recur) subscriptions with upgrades and next-cycle plan changes, preventing overlaps; batched monthly point rebates with duplicate protection.</li>
+              <li><strong>Payment core migration</strong>: in an organization new to distributed systems, carved the parking transaction core out of a legacy monolith and rebuilt it as a microservice payment platform; shifted traffic gradually using feature flags and canary releases, completing the cutover with zero major incidents.</li>
+              <li><strong>Platform ownership</strong>: designed all 11 microservices and remain their primary owner.</li>
+              <li><strong>Idempotent transactions</strong>: built idempotent order processing that guarantees transaction correctness; since launch, it has caused zero double charges or duplicate e-invoices.</li>
+              <li><strong>E-invoicing &amp; reconciliation</strong>: fully automated e-invoice uploads, parking reconciliation and payouts with monitoring and alerts, cutting manual engineering and finance work; along the way, found and fixed amount discrepancies in legacy reconciliation reports that had been causing under-billing.</li>
+              <li><strong>Loyalty points</strong>: single-handedly built the loyalty platform from scratch, integrating a convenience-store chain and a leading telecom operator from account linking to monthly settlement.</li>
+              <li><strong>Subscription management</strong>: unified in-app (RevenueCat) and web (Recur) subscriptions, supporting upgrades and next-cycle plan changes without overlapping active subscriptions; issue subscribers' monthly point rebates in batches with duplicate protection.</li>
             </ul>
 
             <h4>AI Products</h4>
             <p class="stack">TypeScript · LiveKit Agents · OpenAI Realtime · Anthropic API · MCP · Kotlin · Quarkus</p>
             <ul>
-              <li><strong>AI voice assistant</strong>: primary owner of a voice assistant that lets drivers navigate, check lot and curbside availability, and get payment links. Zero to launch in under a month; now available to all subscribers.</li>
+              <li><strong>AI voice assistant</strong>: primary owner of a voice assistant that lets drivers navigate, check parking-lot and on-street space availability, and get payment links. Zero to launch in under a month; now available to all subscribers.</li>
               <li><strong>Reliability by design</strong>: the AI only interprets speech; system rules gate every trip and destination change, limiting hallucination impact. Designed an eval gate that every change must pass before release.</li>
-              <li><strong>OCR</strong>: AI recognition replaced manual data entry, cutting review time per document from ~10 minutes to under 1 minute; PII never reaches logs or storage.</li>
-              <li><strong>Operations MCP server</strong>: marketing and customer-service staff query member and subscription data in natural language without asking engineers, with read/write permission controls, allow-listed tools and audit logs.</li>
+              <li><strong>OCR</strong>: replaced manual data entry with AI-based OCR, cutting review time per document from ~10 minutes to under 1 minute; PII never reaches logs or storage.</li>
+              <li><strong>Operations MCP server</strong>: built an MCP server that lets marketing and customer-service staff query member and subscription data in natural language without asking engineers, with read and write permissions granted separately, allow-listed tools and audit logs.</li>
             </ul>
 
             <h4>Cloud Platform &amp; DevOps</h4>
             <p class="stack">GCP · GKE · Terraform · Kustomize · Argo CD · GitHub Actions · OpenTelemetry</p>
             <ul>
-              <li><strong>GitOps</strong>: manage 5 GKE clusters, 17 services and their GCP resources with Argo CD, Kustomize and Terraform; every change is reviewed in Git, traceable and reversible.</li>
+              <li><strong>GitOps</strong>: manage 5 GKE clusters running 18 production services (incl. the payment platform's 11) and their GCP resources with Argo CD, Kustomize and Terraform; every change is reviewed in Git, traceable and reversible.</li>
               <li><strong>CI/CD standard</strong>: built shared workflows (incl. DB schema review) that became the CI/CD standard for all services; replaced service-account keys with Workload Identity Federation.</li>
-              <li><strong>Observability</strong>: tie traces, logs and metrics together with OpenTelemetry; one trace ID runs from the load balancer through the application, and API latency percentiles feed Grafana, cutting initial incident triage from 10–20 minutes on average to under 5 minutes.</li>
+              <li><strong>Observability</strong>: tie traces, logs and metrics together with OpenTelemetry, with a single trace ID propagating from the load balancer through the application, cutting initial incident triage from 10–20 minutes on average to under 5 minutes; AI-assisted root-cause analysis correlates logs, traces, metrics and source code.</li>
             </ul>
 
             <h4>Leadership &amp; Technology Adoption</h4>
             <ul>
-              <li><strong>Team leadership</strong>: lead a 4-person team, running sprint planning and delivery across four product lines (payments, loyalty, subscriptions, AI); own architecture decisions and technology choices (incl. the parking payment platform and AI voice assistant) and set code review standards; split on-call duties across the team by module and write the runbooks.</li>
-              <li><strong>Agentic coding adoption</strong>: introduced Claude Code, MCP and Skills, now the in-house engineering team's primary way of building software, and presented them company-wide to managers, PMs, marketing and engineers; also use AI to correlate logs, traces, metrics and source code into root-cause analyses, speeding up production troubleshooting.</li>
+              <li><strong>Team leadership</strong>: lead a 4-person team, running sprint planning and delivery across four product lines (payments, loyalty, subscriptions, AI); own architecture decisions and technology choices (incl. the parking payment platform and AI voice assistant) and set code review standards; assign module ownership across the team, serving as second-line escalation, and write the runbooks.</li>
+              <li><strong>Agentic coding adoption</strong>: introduced Claude Code, MCP and Skills, now the in-house engineering team's primary way of building software, and presented them company-wide to managers, PMs, marketing and engineers.</li>
             </ul>
           </article>
 
@@ -99,10 +101,10 @@
             <p class="role">Senior Backend Engineer · Taipei · Southeast Asian buy-now-pay-later (BNPL) platform</p>
             <p class="stack">Spring Boot · MySQL · Redis · RabbitMQ · Kubernetes</p>
             <ul>
-              <li><strong>Payment transactions</strong>: owned the core payment flow, from order placement to payment.</li>
-              <li><strong>Singles' Day (11.11)</strong>: drove performance work on the order flow for the 2022 sale: optimized DB indexes, found and fixed slow hops in the API call chain, and corrected misconfigured upstream/downstream timeouts; with load testing, rate limiting and live monitoring on the day, it handled peaks above 1K QPS and 100 TPS with zero major incidents.</li>
+              <li><strong>Order service</strong>: owned the order service in the core BNPL transaction flow.</li>
+              <li><strong>Singles' Day (11.11)</strong>: drove performance work on the order flow for the 2022 sale: optimized DB indexes, found and fixed bottlenecks in the API call chain, and corrected misconfigured upstream/downstream timeouts; with load testing, rate limiting and live monitoring on the day, the order flow handled peaks above 1K QPS and 100 TPS with zero major incidents.</li>
               <li><strong>Ops tooling</strong>: designed a tool linking Sentry alerts to logs and traces, cutting manual cross-platform lookups.</li>
-              <li><strong>CI/CD security</strong>: integrated a dependency scanner into CI/CD that blocks non-compliant applications from production and produces scan reports.</li>
+              <li><strong>CI/CD security</strong>: integrated a dependency scanner into the CI/CD pipeline to block non-compliant applications from reaching production and generate scan reports.</li>
             </ul>
           </article>
 
@@ -114,10 +116,9 @@
             <p class="role">Backend / DevOps Engineer · Taipei</p>
             <p class="stack">Spring Boot · Quarkus · Oracle · PostgreSQL · Redis · Kafka · OpenShift · Argo CD</p>
             <ul>
-              <li><strong>Multi-cluster operations (team)</strong>: ran ~8 OpenShift clusters (SIT / UAT / PROD) with 1,000+ pods.</li>
-              <li><strong>CI/CD (team)</strong>: maintained Azure DevOps + Argo CD CI/CD.</li>
-              <li><strong>CI/CD improvements</strong>: introduced Argo Rollouts for progressive delivery, and integrated SAST, open-source vulnerability &amp; license scanning and image vulnerability scanning into CI/CD.</li>
-              <li><strong>Observability (team)</strong>: built and ran Grafana, Graylog and Jaeger for incident and performance analysis.</li>
+              <li><strong>Multi-cluster operations</strong>: ran ~8 OpenShift clusters (SIT / UAT / PROD) with 1,000+ pods.</li>
+              <li><strong>CI/CD</strong>: maintained Azure DevOps + Argo CD CI/CD, introduced Argo Rollouts for progressive delivery, and integrated SAST, open-source vulnerability &amp; license scanning and image vulnerability scanning into the pipeline.</li>
+              <li><strong>Observability</strong>: built and ran Grafana, Graylog and Jaeger for incident and performance analysis.</li>
               <li><strong>Credit card system</strong>: built and ran credit card REST APIs (600+ QPS, 100+ TPS) and batch jobs; built micro-frontend SPAs (Angular, single-spa).</li>
             </ul>
           </article>
@@ -130,7 +131,7 @@
             <p class="role">Full Stack Engineer · Taipei</p>
             <p class="stack">Java · Spring · Struts2 · Hibernate · Oracle · jQuery</p>
             <ul>
-              <li><strong>E-invoice platform</strong>: more than 100 million rows of hot data; kiosk applications (front end and back end); i18n.</li>
+              <li><strong>E-invoice platform</strong>: worked on an e-invoice platform with 100M+ rows of hot data; built kiosk applications (front end and back end) with i18n.</li>
               <li><strong>Donation platform</strong>: responsive redesign for in-app WebView, Firebase push notifications, Google Maps API, Git and Jenkins CI/CD.</li>
             </ul>
           </article>
