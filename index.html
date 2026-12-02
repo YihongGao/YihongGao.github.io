@@ -32,7 +32,7 @@
             Team Lead (4 engineers) at Autopass, with final accountability for production operations and incident response.
           </p>
           <ul>
-            <li><strong>Systems &amp; architecture</strong>: design and deliver a microservice payment platform handling nearly 400K transactions a month (idempotent transactions, GitOps rollback, multi-service GKE operations) across architecture, backend, GCP/Kubernetes infrastructure and CI/CD.</li>
+            <li><strong>Systems &amp; architecture</strong>: design and deliver a microservice payment platform (idempotent transactions, GitOps rollback, multi-service GKE operations) across architecture, backend, GCP/Kubernetes infrastructure and CI/CD.</li>
             <li><strong>AI applications</strong>: brought AI into internal operations (OCR, an operations MCP server) to cut manual work, built an AI voice assistant, and led the team's adoption of agentic coding.</li>
           </ul>
         </div>
@@ -60,7 +60,7 @@
             <h4>Payments &amp; Loyalty Backend</h4>
             <p class="stack">Kotlin · Quarkus · GraalVM Native Image · PostgreSQL · Redis · GCP Pub/Sub</p>
             <ul>
-              <li><strong>Large-scale system migration</strong>: in an organization new to distributed systems, led the carve-out of the parking transaction core from a legacy monolith into a highly available, scalable microservice payment platform (nearly 400K transactions and 2M+ parking sessions per month), shifting traffic gradually with feature flags and canary releases with zero major incidents; primary owner of all 11 microservices, from architecture and development to on-call.</li>
+              <li><strong>Large-scale system migration</strong>: in an organization new to distributed systems, led the carve-out of the parking transaction core from a legacy monolith into a highly available, scalable microservice payment platform, shifting traffic gradually with feature flags and canary releases with zero major incidents; primary owner of all 11 microservices, from architecture and development to on-call.</li>
               <li><strong>Idempotent transactions</strong>: built idempotent order processing that safeguards transaction correctness, with zero double charges or duplicate e-invoices from order processing since launch.</li>
               <li><strong>E-invoicing &amp; reconciliation</strong>: fully automated e-invoice uploads, reconciliation and payouts with monitoring and alerts, reducing manual engineering and finance work; along the way, found and fixed amount errors in legacy financial reports, reducing losses.</li>
               <li><strong>Loyalty points</strong>: single-handedly built the loyalty platform from scratch, integrating a national convenience-store chain and a major telecom operator from account linking to monthly settlement.</li>
@@ -70,7 +70,7 @@
             <h4>AI Products</h4>
             <p class="stack">TypeScript · LiveKit Agents · OpenAI Realtime · Anthropic API · MCP · Kotlin · Quarkus</p>
             <ul>
-              <li><strong>AI voice assistant</strong>: primary owner of a voice assistant that lets drivers navigate, check lot and curbside availability, and get payment links. Zero to launch in under a month; now available to all 7,000+ subscribers.</li>
+              <li><strong>AI voice assistant</strong>: primary owner of a voice assistant that lets drivers navigate, check lot and curbside availability, and get payment links. Zero to launch in under a month; now available to all subscribers.</li>
               <li><strong>Reliability by design</strong>: the AI only interprets speech; system rules gate every trip and destination change, limiting hallucination impact. Designed an eval gate that every change must pass before release.</li>
               <li><strong>OCR</strong>: AI recognition replaced manual data entry, cutting review time per document from ~10 minutes to under 1 minute; PII never reaches logs or storage.</li>
               <li><strong>Operations MCP server</strong>: marketing and customer-service staff query member and subscription data in natural language without asking engineers, with read/write permission controls, allow-listed tools and audit logs.</li>
