@@ -63,9 +63,9 @@
             <ul>
               <li><strong>Payment core migration</strong>: in an organization new to distributed systems, led the carve-out of the parking transaction core from a legacy monolith and rebuilt it as a microservice payment platform; shifted traffic gradually using feature flags and canary releases, completing the cutover with zero major incidents.</li>
               <li><strong>Platform ownership</strong>: designed the parking payment platform's architecture and remain the primary owner of 13 production services.</li>
-              <li><strong>Idempotent transactions</strong>: built idempotent order processing that guarantees transaction correctness.</li>
+              <li><strong>Idempotent transactions</strong>: built idempotent order processing that prevents double charges and duplicate e-invoices.</li>
               <li><strong>E-invoicing &amp; reconciliation</strong>: fully automated e-invoice uploads, parking reconciliation and payouts with monitoring and alerts, cutting manual engineering and finance work.</li>
-              <li><strong>Under-billing fix</strong>: found and fixed amount discrepancies in legacy reconciliation reports that had been causing under-billing.</li>
+              <li><strong>Under-billing fix</strong>: dug into the finance workflow, proactively found legacy accounting errors and resolved the under-billing.</li>
               <li><strong>Loyalty points</strong>: single-handedly built the loyalty platform from scratch, integrating a convenience-store chain and a leading telecom operator from account linking to monthly settlement.</li>
               <li><strong>Subscription management</strong>: unified in-app (RevenueCat) and web (Recur) subscriptions, supporting upgrades and next-cycle plan changes without overlapping active subscriptions; built batched issuance of subscribers' monthly point rebates with duplicate protection.</li>
             </ul>
