@@ -95,11 +95,26 @@ section li { margin: 4px 0; }
 }
 
 @media print {
-  @page { size: A4; margin: 14mm; }
-  body { background: #fff; font-size: 10pt; }
-  .cv { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+  @page { size: A4; margin: 12mm 14mm; }
+  body { background: #fff; font-size: 9.5pt; line-height: 1.45; }
+  .cv { margin: 0; padding: 0; box-shadow: none; max-width: none; border-radius: 0; }
   .lang-switch { display: none; }
   a { color: inherit; }
-  section { break-inside: auto; padding: 12px 0; }
-  .job, li { break-inside: avoid; }
+  .cv-header { grid-template-columns: 72px 1fr; gap: 18px; padding-bottom: 14px; }
+  .cv-header img { width: 72px; height: 72px; }
+  .cv-header h1 { font-size: 1.6rem; }
+  .headline { font-size: 0.95rem; }
+  .contact { font-size: 0.85rem; }
+  section { grid-template-columns: 96px 1fr; gap: 16px; padding: 10px 0; break-inside: auto; }
+  section:not(:has(.job)) { break-inside: avoid; }
+  section li { margin: 2px 0; }
+  .job + .job { margin-top: 16px; }
+  .job-head h3 { font-size: 1.05rem; }
+  .job h4 { margin: 10px 0 0; font-size: 0.95rem; }
+  .role, .stack { font-size: 0.82rem; }
+  .role { margin: 0 0 2px; }
+  section p { margin-bottom: 8px; }
+  section ul { margin-bottom: 6px; }
+  .job-head, .role, .stack, .job h4 { break-after: avoid; }
+  li { break-inside: avoid; }
 }
