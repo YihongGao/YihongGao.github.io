@@ -33,7 +33,7 @@
           </p>
           <ul>
             <li><strong>Team leadership</strong>: own sprint planning, architecture decisions and code review standards across four product lines (payments, loyalty, subscriptions, AI).</li>
-            <li><strong>Systems &amp; architecture</strong>: designed and delivered a microservice payment platform end to end, spanning architecture, backend, GCP/Kubernetes infrastructure and CI/CD; migrated it with zero major incidents, with idempotent transactions preventing double charges.</li>
+            <li><strong>Systems &amp; architecture</strong>: designed and delivered a microservice payment platform end to end (architecture, backend, GCP/Kubernetes infrastructure, CI/CD) and cut over from the legacy monolith with zero major incidents; idempotent transactions prevent double charges.</li>
             <li><strong>AI applications</strong>: brought AI into internal operations (OCR, an operations MCP server) to cut manual work, built an AI voice assistant, and led the team's adoption of agentic coding.</li>
           </ul>
         </div>
@@ -62,7 +62,7 @@
             <p class="stack">Kotlin · Quarkus · PostgreSQL · Redis · GCP Pub/Sub</p>
             <ul>
               <li><strong>Payment core migration</strong>: in an organization new to distributed systems, led the carve-out of the parking transaction core from a legacy monolith and rebuilt it as a microservice payment platform; shifted traffic gradually using feature flags and canary releases, completing the cutover with zero major incidents.</li>
-              <li><strong>Platform ownership</strong>: designed the architecture of all 11 microservices and remain their primary owner.</li>
+              <li><strong>Platform ownership</strong>: designed the parking payment platform's architecture and remain the primary owner of 13 production services.</li>
               <li><strong>Idempotent transactions</strong>: built idempotent order processing that guarantees transaction correctness; since launch, it has caused zero double charges or duplicate e-invoices.</li>
               <li><strong>E-invoicing &amp; reconciliation</strong>: fully automated e-invoice uploads, parking reconciliation and payouts with monitoring and alerts, cutting manual engineering and finance work.</li>
               <li><strong>Under-billing fix</strong>: found and fixed amount discrepancies in legacy reconciliation reports that had been causing under-billing.</li>
